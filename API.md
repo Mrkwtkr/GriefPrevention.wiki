@@ -1,14 +1,14 @@
-# Getting Started
+# 入门指南
 
-This wiki page will guide you through the steps of adding and utilizing the GriefPrevention developer API to your Sponge plugin.
-You will be expected to have at least basic knowledge of developing Java plugins for Sponge API in order to apply this information.
-If you are new to Sponge API more information can be found on the [Sponge Docs](https://docs.spongepowered.org/master/en-GB/plugin/index.html).
+此维基百科将指引你如何为自己的Sponge插件添加和使用GriefPrevention的开发者API。
+为了应用此部分的信息，你应当已具备基于Sponge API开发Java插件的基础知识。
+如果你是初次接触Sponge API，详情可查阅[Sponge文档](https://docs.spongepowered.org/master/en-GB/plugin/index.html).
 
 ## Gradle
-Sponge and Forge developers should be familiar with Gradle and its use in plugin/mod development.
+Sponge与Forge开发者应该很熟悉Gradle，因为在开发插件/模组时有过使用。
 
 ### build.gradle
-Below is an example of the repositories and dependencies block of your build.gradle that targets the GP API v0.8.
+下方给出了你build.gradle中指向GP API v0.8的仓库和依赖的块的示例。
 ```java
 repositories {
     jcenter()
@@ -29,9 +29,8 @@ dependencies {
 
 ## Sponge API
 
-### Plugin Annotation
-If you are developing a plugin that will work with GriefPrevention, you must include 
-it as a dependency in your `@Plugin` declaration.
+### 插件注释
+如果你正在开发一个与GriefPrevention作用的插件,你必须将其作为依赖项包含在你的`@Plugin`声明中。
 ```java
 @Plugin(
     id = "gpapiexample",
@@ -44,8 +43,8 @@ it as a dependency in your `@Plugin` declaration.
     })
 ```
 
-### Creating an Instance
-Example plugin main class:
+### 创建一个实例
+插件主类示例:
 ```java
 import me.ryanhamshire.griefprevention.GriefPrevention;
 import me.ryanhamshire.griefprevention.api.GriefPreventionApi;
@@ -75,8 +74,8 @@ public class MyAddon {
 }
 ```
 
-### Using the GriefPrevention API
-Example method on creating and saving a claim using the GP API:
+### 使用GriefPrevention API
+使用GP API创建并储存一个领地的方法示例：
 ```java
 import me.ryanhamshire.griefprevention.api.claim.Claim;
 import me.ryanhamshire.griefprevention.api.claim.ClaimResult;
