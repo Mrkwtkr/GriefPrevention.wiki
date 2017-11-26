@@ -1,33 +1,33 @@
-GriefPrevention is a plugin that provides self-service region protection functionality, giving you additional options to fine tune aspects such as door, chest, and build permissions for users or groups of users! Below some basic instructions for claim management for more fine tuned control over your claims check out the [Flags page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags).
+GriefPrevention是一个提供了自助式区域保护功能的插件，它让你能通过额外的选项微调用户或用户组对门、箱子、建造等方面的权限。下方给出了一些基础的领地管理说明，若需要进一步的调整请查阅[权限页面](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)。
 
-All the examples are with the defaults at the time of writing this in mind.
+所有示例编写时均为默认情况。
 
-## Claim Creation
+## 创建领地
 
-There are two types of claims, admin and basic, with each having a 2D and 3D mode. To switch between types use `/adminclaims` and `/basicclaims`. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. The two different modes are defined in the way the claims are shaped. To switch between modes use `/cuboidclaims`: 2D claims will go from 5 blocks below the lowest point you marked to max Y-level. In 3D mode the Y-level is set depending on where exactly you clicked allowing for more control over your exact claim size.  
-For a player to claim chunks they need the permissions and enough claim-blocks for the size of their claim which can be configured with [Options](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options).
+一共有两种类型的领地，系统领地与基础领地，两者均拥有二维和三维模式。领地类型切换可使用`/adminclaims`与`/basicclaims`。相比普通玩家能创建的基础领地，系统领地没有尺寸限制，且拥有不同的权限。两种模式则源于领地成形定义的差异。模式切换可使用`/cuboidclaims`：二维领地从你标记的最低点以下5格开始，直到Y高度的最大值。在三维模式中Y高度取决于你实际的点击位置，允许更为精确的领地尺寸控制。
+玩家若要认领区块，他们需要对应的权限节点和足够的领地方块数，你可以在[选项](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)中进行配置。
 
-### Golden Shovel
-You create claims with a golden shovel (item can be changed in the configs), which can also change claim size and position. Remember there are commands to switch claim type and mode!
+### 金锹
+你需要使用金锹来创建领地（物品可在配置文件中修改），或改变领地的尺寸和位置。别忘了还有改变领地类型和模式的指令！
 
-* Creating a new claim: Right click at two points to mark the corners
-* Resizing a claim: Right click once in an existing claim to see the markers. Right click on a corner block and then again on a different position to move that corner.
-* Cancelling operations: Putting away a golden shovel without completing an operation cancels all actions
+* 创建一个新领地：右击两点标记对角
+* 改变领地尺寸：在一个现有的领地中右击以查看标记，右击一个对角方块，之后再右击一个不同的位置来移动所选的对角
+* 取消操作：在未完成一个操作时放下金锹会取消所有动作
 
-The shovel can also be used to subdivide a claim. To switch to that mode, use `/claimsubdivide`.
+锹也能用于细分领地，使用`/claimsubdivide`可以切换到细分模式。
 
-### Wooden stick
-Basic tool, you can use it to indicate the position of claims, and identify who the owners of the claims are.
+### 木棍
+基础工具，你可以用它显示领地的位置，同时查看领地的所有者。
 
-* Right clicking shows existing claim locations
-* Shift right clicking searches for all claims in a 100 block radius and shows their location
-* Left clicking hides the markers
+* 右键点击显示现有领地的位置
+* Shift右键点击查找100格以内的所有领地，并显示他们的位置
+* 左键点击隐藏标记
 
-## Claim Settings
+## 领地设定
 
-To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
-There are also commands to change the claim name, greeting, and farewell.
+站在领地中使用`/claiminfo`可获取领地的普通信息。在文字上悬停可查看各种不需要输入指令即可改变的细节。
+你可以用指令改变领地名，欢迎语以及告别语。
 
-## Allowing other players to access your claim
+## 给予其他玩家领地权限
 
-You can give other players access to your basic claim using the [trust commands](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trust-1), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
+使用[信任指令](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trust-1)可以给予其他玩家访问你基础领地的权限，举例来说，要将你领地的建造权限给你的朋友"Applehead"，你只需要执行`/trust Applehead`。
