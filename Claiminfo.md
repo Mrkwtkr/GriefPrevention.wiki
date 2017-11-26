@@ -1,20 +1,19 @@
-`/claiminfo` will show you information about a claim and allows to change a few claim specific settings.
+`/claiminfo` 会为你显示一个领地的信息，并且让你能改变一些特定的领地设定。
+## 输出示例
 
-## Example output
+![/claiminfo输出示例](https://i.imgur.com/fdHl6Fz.png)
 
-![/claiminfo example output](https://i.imgur.com/fdHl6Fz.png)
+## 管理设定
+当你拥有一个领地的控制权时，管理设定的按钮会出现在领地信息输出的顶部。
+### 拒绝信息
+如果设为`OFF`，玩家在试图进行某些行为但没有权限的情况下不会看到警告信息。
+### 领地期限
+如果设为`OFF`，领地不会受到领地期限的影响。
+### 权限覆盖
+如果设为`OFF`，领地将会忽视其领地类型的权限覆盖。
+### PvP覆盖
+覆盖Sponge配置中的维度PvP设定，它拥有三种状态：
 
-## Admin Settings
-When you have control over claim a admin settings button will appear at the top of the claiminfo output.
-### DenyMessages
-If set to `OFF` players won't see a warning message when trying to do things they don't have permissions/flags for.
-### ClaimExpiration
-If set to `OFF` the claim won't be affected by claim expiration.
-### FlagOverrides
-If set to `OFF` the claim ignores flag overrides for its claim type.
-### PvPOverride
-Overrides the dimensions PvP settings from the Sponge config. It has three states:  
-
-`TRUE` - enables PvP in the claim  
-`FALSE` - disables PvP in the claim  
-`UNDEFINED` - uses the setting defined in the Sponge config  
+`TRUE` - 启用领地中的PvP
+`FALSE` - 禁用领地中的PvP
+`UNDEFINED` - 使用Sponge配置中定义的设定
