@@ -1,51 +1,46 @@
-# IMPORTANT - Before upgrading to 4.0.0+ READ
+# 重要 - 在更新至4.0.0以上版本前请阅读
 
-This is a MAJOR update and it is highly suggested to make a full backup
-of all your data before upgrading. You've been warned!
+此次为重大更新，强烈建议在更新前对所有数据进行完全备份。这是警告！
 
-If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'claim-block-system' is set to 'AREA' in global config. You will also need to enable the classic migrator in order to fix bad Y boundaries. You can find this option in GP's global config labeled 'classic'. Simply set this to true and all claims will be fixed on startup.
+如果你准备从4.0.0以前的版本更新，强烈推荐跳过以下内容并确保'claim-block-system'在全局配置中已设为'AREA'。你也需要启用经典的迁移器以修复损坏的Y轴边界。你可以在GriefPrevention的全局配置中通过关键词'classic'找到此选项。将其设为true，所有领地便会在启动时修复。
 
-If you are already on 4.0.0 and want to migrate from VOLUME to AREA system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
+如果你已经在使用4.0.0版本，并且需要从VOLUME转移到AREA系统，只需要参考4.0.0更新，将'migration-area-rate'设为与当时相同的值即可。
 
-If you want to reset all accrued claim block data for players, set 'reset-accrued-claim-blocks' to true. This will reset each player's accrued claim blocks to match the exact cost of all their claims owned. It will also reset all bonus claim blocks to 0 so take a backup of your config if you need to know what it was previously.
+如果你需要重置玩家全部已用领地方块的数据，可将'reset-accrued-claim-blocks'设为true。这会重置每个玩家已用的领地方块，以匹配他们所拥有的全部领地的消耗。这也会使全部额外的领地方块重置为0，因此如果你需要知道原本的配置最好保留备份。
 
-# MIGRATION - Optional
-If you absolutely want to use the VOLUME claimblock system then understand it requires a complete change of how claimblocks are handled by calculating height into claimblocks in order to balance creating a 3D claim with no parent in the wilderness. This is so if a player creates both a 10x10x10 claim and 10x10x256 claim they do not pay the same cost. Make sure to properly test before rolling out this change into production.
+# 迁移 - 可选
+如果你确定要使用VOLUME领地系统，那么为了理解它，你需要改变对领地方块处理的认知，为了平衡三维领地的创建，需要将高度算作领地方块。就好比一个玩家同时创建了10x10x10和10x10x256的两块领地，两者并不会拥有同样的消耗。在将改动付诸实践之前，务必进行适当的测试工作。
 
-This new update adds support for 3D claiming by introducing the VOLUME system. The VOLUME system will alter how change blocks are counted in order to balance the 3D claiming system. The following will be changed if enabled :
-*  Each block will cost 1 claim block.
-*  Y will be factored into claim block cost.
-*  2D claims must be between bedrock to sky.
-*  Any claim between bedrock and sky is 3D.
-*  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
+此次更新引入了新的VOLUME系统，从而增加了对三维领地的支持。为了平衡三维领地系统，VOLUME系统会调整方块改变的计数方式。启用此系统将会产生以下改变：
+*  每个方块将会占用1个领地方块；
+*  Y轴将会影响到领地方块的消耗；
+*  二维领地仅指代从基岩到天空；
+*  所有处于基岩与天空之间的领地均为三维；
+*  一个二维领地(16x16x256)将会消耗65,536块而不是256块，因为Y轴总会纳入计算。
 
-There are 2 options for migrating to a new claim block system
+有两种选项可迁移到新的领地方块系统
 
-1. Migrating existing data
-In order to migrate your existing claimblock playerdata, edit GP's global config
-and under the playerdata category, set 'migration-volume-rate' to a
-value you want each claim block total to be multiplied with. The
-recommended default is 256, however you may set it to whatever you
-please. Setting the value to 0 will reset all claimblock accrual data.
-The migrator will only run once as it flags each data file it changes.
-If you need to run the migrator again, set 'reset-migrations' to true in global config. Attempting to run the migrator a second time without doing this will do nothing as each playerdata file is flagged that it has been migrated.
+1. 迁移已有数据
+为了迁移已有的玩家领地数据，可编辑插件的全局配置，在玩家数据类别中，'migration-volume-rate'代表每个领地方块要乘的系数值，推荐的默认值是256，你可以根据自身需要进行设定。将其设为0会重置全部已用领地方块的数据。
+迁移器只会运行一次，因为它会标记所更改的每个数据文件。
+如果你需要再次运行迁移器，需要在全局配置中将'reset-migrations'设为true。如果不进行此操作直接再次运行，任何改动都不会发生，因为每个玩家数据文件都被标记了已迁移状态。
 
-2. Resetting accrued block data
-This is the easiest method as it simply resets each player's accrued claim blocks to match what they own. To use this method, set 'reset-accrued-claim-blocks' to true in GP's global config. After server starts up, every player's accrued claim blocks should be exactly what they need for the claims they own.
-Note: Using this method also resets bonus claim blocks to 0. Backup if this is needed.
+2. 重置已用方块数据
+这是最简单的方法，因为每个玩家已用的领地方块都会被重置并匹配他们拥有的领地大小。若使用此方法，你需要在全局配置中将'reset-accrued-claim-blocks'设为true。在服务器启动后，每个玩家已用的领地方块数应与他们实际拥有的大小相匹配。
+注意：使用此方法也会重置额外的领地方块为0，如果有必要请做好备份。
 
-# GriefPrevention Wiki
-*For SpongePowered servers. Based on, but different from the Bukkit version of the same name.*
+# GriefPrevention百科
+*为Sponge服务器而生，源自Bukkit同名插件，但本同末异。*
 
-* [Sponge Forums](https://forums.spongepowered.org/t/griefprevention-official-thread-1-8-9-1-10-2-1-11/1123)  
-* [Official Downloads](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/)  
-* [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefPrevention related talk.
+* [Sponge论坛](https://forums.spongepowered.org/t/griefprevention-official-thread-1-8-9-1-10-2-1-11/1123)  
+* [官方下载链接](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/)  
+* [Discord服务器](https://discord.gg/jy4FQDz) - 需要帮助，有疑问或有关GriefPrevention的讨论均可参与。
 
-A definitive all-in-one solution for protecting your servers and worlds against griefers, trolls, bullies or malicious players.
-It works out of the box and fully integrates with your permission plugin, although we strongly recommend the latest version of [LuckPerms](https://ci.lucko.me/job/LuckPerms/) due to some bugs with other plugins. 
+为服务器保护提供可靠的一体化解决方案，免于各种恶意破坏或捣乱的玩家。
+它“开箱即用”，并且可与你的权限插件有机结合，但我们还是强烈推荐你使用最新版本的[LuckPerms](https://ci.lucko.me/job/LuckPerms/)因为其他插件会产生bug。
 
-It has an intuitive user interface for modifying flags and for administering claims, which is easy to read and easy to modify.
+它提供了一个直观的用户界面，易于浏览和修改，方便玩家调整权限和管理领地。
 
-It will work on both Vanilla and Forge servers (Latest SpongeVanilla/SpongeForge (b1878+))
+它适用于原版和Forge服务器(最新版 SpongeVanilla/SpongeForge (b1878+))
 
-Note: PermissionEx is NOT supported as it is a dead plugin.
+注意: 不支持天国的PermissionEx。
