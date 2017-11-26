@@ -1,448 +1,448 @@
-# Command Overview
+# 指令概述
 
-Arguments Key: \<required\> [optional]
+参数关键词: \<必填\> [可选]
 
-### Claims
+### 领地
 
 * [/abandonclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonclaim)
 * [/abandonallclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonallclaims)
 * [/abandontopclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandontopclaim)
 * [/basicclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#basicclaims)
 * [/claim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claim)
-* [/claimbook [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
-* [/claimfarewell \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
-* [/claimgreeting \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
+* [/claimbook [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
+* [/claimfarewell \<"信息"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
+* [/claimgreeting \<"信息"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
 * [/claimbuy](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbuy)
-* [/claimsell \<price\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsell-price)
-* [/buyclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
-* [/sellclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
+* [/claimsell \<价格\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsell-price)
+* [/buyclaimblocks [方块数]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
+* [/sellclaimblocks [方块数]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
 * [/cuboid](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#cuboid)
 * [/inherit](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#inherit)
-* [/claimlist [\<player\> [world]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimlist-player-world)
+* [/claimlist [\<玩家\> [世界]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimlist-player-world)
 * [/claiminfo [id]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claiminfo-id)
 * [/claimsetspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsetspawn)
 * [/claimspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimspawn)
 * [/claimsubdivide](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsubdivide)
-* [/claimtransfer [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimtransfer-player)
-* [/givepet cancel|\<player\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#givepet-cancelplayer)
-* [/claimname ["name"]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimname-name)
-* [/playerinfo \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#playerinfo-player-worldplayerworld)
+* [/claimtransfer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimtransfer-player)
+* [/givepet cancel|\<玩家\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#givepet-cancelplayer)
+* [/claimname ["名称"]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimname-name)
+* [/playerinfo \<玩家\> \<世界\>|\<玩家\>|[\<世界\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#playerinfo-player-worldplayerworld)
 
-### Flags
+### 权限
 
 * [/claimflagdebug](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagdebug)
-* [/claimflag [\<flag\> \<source\> \<target\> \<value\> [context] | \<target\> \<value\> [context]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflag-flag-source-target-value-context--target-value-context)
-* [/claimflaggroup \<group\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflaggroup-group-flag-source-target-value--target-value)
-* [/claimflagplayer \<player\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagplayer-player-flag-source-target-value--target-value)
+* [/claimflag [\<权限\> \<来源\> \<目标\> \<值\> [context] | \<目标\> \<值\> [context]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflag-flag-source-target-value-context--target-value-context)
+* [/claimflaggroup \<组\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflaggroup-group-flag-source-target-value--target-value)
+* [/claimflagplayer \<玩家\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagplayer-player-flag-source-target-value--target-value)
 * [/claimflagreset](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagreset)
 
-### Options
-* [/claimoption [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoption-option-value)
-* [/claimoptiongroup \<group\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptiongroup-group-option-value)
-* [/claimoptionplayer \<player\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptionplayer-player-option-value)
+### 选项
+* [/claimoption [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoption-option-value)
+* [/claimoptiongroup \<组\> [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptiongroup-group-option-value)
+* [/claimoptionplayer \<玩家\> [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptionplayer-player-option-value)
 
-### Trust
+### 信任
 
-* [/accesstrust \<player\> \<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
-* [/permissiontrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
-* [/containertrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
-* [/trust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
-* [/trustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
-* [/untrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
-* [/untrustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
+* [/accesstrust \<玩家\> \<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
+* [/permissiontrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
+* [/containertrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
+* [/trust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
+* [/trustall \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
+* [/untrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
+* [/untrustall \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
 * [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustlist)
 
-### Admin
+### 管理
 
-* [/adjustbonusclaimblocks \<player\> \<amount\> [world]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-player-amount-world)
-* [/setaccruedclaimblocks \<player\> \<amount\> [\<world\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#setaccruedclaimblocks-player-amount-world)
+* [/adjustbonusclaimblocks \<玩家\> \<数量\> [世界]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-player-amount-world)
+* [/setaccruedclaimblocks \<玩家\> \<数量\> [\<世界\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#setaccruedclaimblocks-player-amount-world)
 * [/adminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaims)
-* [/adminclaimlist [world]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaimlist-world)
+* [/adminclaimlist [世界]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaimlist-world)
 * [/deleteclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteclaim)
 * [/deleteallclaims [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteallclaims-player)
 * [/deletealladminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deletealladminclaims)
 * [/ignoreclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoreclaims)
-* [/claimclear \<target\> [\<claim\> [\<world\>]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimclear-target-claim-world)
-* [/claimpermissiongroup \<group\> [\<permission\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissiongroup-group-permission-value)
-* [/claimpermissionplayer \<player\> [\<permission\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissionplayer-player-permission-value)
+* [/claimclear \<目标\> [\<领地\> [\<世界\>]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimclear-target-claim-world)
+* [/claimpermissiongroup \<组\> [\<权限节点\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissiongroup-group-permission-value)
+* [/claimpermissionplayer \<玩家\> [\<权限节点\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissionplayer-player-permission-value)
 * [/restorenature](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenature)
 * [/restorenatureaggressive](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenatureaggressive)
-* [/restorenaturefill [radius]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenaturefill-radius)
+* [/restorenaturefill [半径]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenaturefill-radius)
 * [/unlockdrops](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unlockdrops)
-* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-onoffrecordpaste-player)
+* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<玩家\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-onoffrecordpaste-player)
 * [/gpreload](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpreload)
 
-### Chat
+### 聊天
 
 * [/ignoredplayerlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoredplayerlist)
-* [/ignoreplayer [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoreplayer-player)
-* [/unignoreplayer [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unignoreplayer-player)
-* [/separate \<player1\> \<player2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#separate-player1-player2)
-* [/unseparate \<player1\> \<player2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unseparate-player1-player2)
-* [/softmute \<player\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#softmute-player)
+* [/ignoreplayer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoreplayer-player)
+* [/unignoreplayer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unignoreplayer-player)
+* [/separate \<玩家1\> \<玩家2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#separate-player1-player2)
+* [/unseparate \<玩家1\> \<玩家2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unseparate-player1-player2)
+* [/softmute \<玩家\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#softmute-player)
 
 
-### Misc
+### 杂项
 
 * [/gphelp](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gphelp)
 
 
-# Command Detail
+# 指令详情
 
-### Claims
+### 领地
 ___
 #### `/abandonclaim`
-Abandons a claim
+废弃一个领地
 
 ___
 #### `/abandonallclaims`
-Abandons ALL your claims
+废弃你全部的领地
 
 ___
 #### `/abandontopclaim`
-Abandons a claim and all its subdivisions
+废弃一个领地以及它全部的子区域
 
 ___
 #### `/basicclaims`
-**Aliases**: `bc`
+**别名**: `bc`
 
-Switches the shovel tool back to basic claims mode.
+将锹工具切换回基础领地模式
 
 ___
 #### `/claim`
-Claims a selection made in WorldEdit.
-Note: This command will not work unless the server has WorldEdit.
+认领一个WE插件选区  
+注意：此指令仅在服务器安装WorldEdit时生效
 
 ___
-#### `/claimbook [player]`
-Gives a player a manual about claiming land.
+#### `/claimbook [玩家]`
+给玩家一本关于认领土地的手册
 
 ___
-#### `/claimfarewell <"message">`
-Sets the farewell message of your claim
+#### `/claimfarewell <"信息">`
+设定你领地的告别信息
 
-To unset, `/claimfarewell ""`
+若需要取消设定，使用`/claimfarewell ""`
 ___
-#### `/claimgreeting <"message">`
-Sets the greeting message of your claim
+#### `/claimgreeting <"信息">`
+设定你领地的欢迎信息
 
-To unset, `/claimgreeting ""`
+若需要取消设定，使用`/claimgreeting ""`
 ___
 #### `/claimbuy`
 
-View a list of claims for sale. Click [Buy] to purchase.
+查看出售中领地的列表，点击[Buy]来购买
 
 ___
-#### `/claimsell [price]`
+#### `/claimsell [价格]`
 
-Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
-
-___
-#### `/buyclaimblocks [numberOfBlocks]`
-**Aliases**: `buyclaim`
-
-Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
+将你的领地按照设定价格出售，若要禁用出售，可将价格设为-1或在/claiminfo中将ForSale设为false
 
 ___
-#### `/sellclaimblocks [numberOfBlocks]`
-**Aliases**: `sellclaim`
+#### `/buyclaimblocks [方块数]`
+**别名**: `buyclaim`
 
-Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
+使用服务器货币购买额外的领地方块，在未安装经济插件的服务器无效
+
+___
+#### `/sellclaimblocks [方块数]`
+**别名**: `sellclaim`
+
+将你的领地方块出售换取服务器货币，在未安装经济插件的服务器无效
 
 ___
 #### `/cuboid`
-**Aliases**: `cuboidclaims`
+**别名**: `cuboidclaims`
 
-Toggles 3D cuboid claims mode.
+切换三维立体领地模式
 
 ___
 #### `/inherit`
-**Aliases**: `inheritpermissions`
+**别名**: `inheritpermissions`
 
-Toggles subdivision inherit mode
+切换子区域继承模式
 
 ___
-#### `/claimlist [<player> [world]]`
-**Aliases**: `claimslist`
+#### `/claimlist [<玩家> [世界]]`
+**别名**: `claimslist`
 
-List information about a player's claim blocks and claims.
+列出一个玩家的领地方块以及领地信息
 
 ___
 #### `/claiminfo [id]`
-**Aliases**: `claimsinfo`
+**别名**: `claimsinfo`
 
-Gets information about a claim you are standing in or by claim id.
+获取你所处的领地信息，或指定id的领地的信息
 
 ___
 #### `/claimsetspawn`
-**Aliases**: `claimsetspawn`
+**别名**: `claimsetspawn`
 
-Sets the spawn of your claim to the location you are standing in.
+将你领地的出生点设为你所处的位置
 
 ___
 #### `/claimspawn`
-**Aliases**: `claimspawn`
+**别名**: `claimspawn`
 
-Teleports you to claim spawn, if available.
+如果传送可行的话，将你传送到领地的出生点
 
 ___
 #### `/claimsubdivide`
-**Aliases**: `subdivideclaims`, `sc`
+**别名**: `subdivideclaims`, `sc`
 
-Switches the shovel tool to subdivision mode, used to subdivide your claims
-
-___
-#### `/claimtransfer [player]`
-**Aliases**: `transferclaim`
-
-Transfer the claim you're standing in to a player.
+将锹切换为分区模式，用于划分子区域
 
 ___
-#### `/givepet cancel|<player>`
-Allows a player to give away a pet they tamed.
+#### `/claimtransfer [玩家]`
+**别名**: `transferclaim`
+
+将你所处的领地转移给一个玩家
 
 ___
-#### `/claimname ["name"]`
-Sets the name of your claim
+#### `/givepet cancel|<玩家>`
+允许一个玩家留下他们驯养的宠物
 
 ___
-#### `/playerinfo <player> <world>|<player>|[<world>]`
-Gets information about a player
+#### `/claimname ["名称"]`
+设定你领地的名称
+
+___
+#### `/playerinfo <玩家> <世界>|<玩家>|[<世界>]`
+获取一个玩家的信息
 
 
-### Flags
+### 权限
 
 ___
 #### `/claimflagdebug`
-**Aliases**: `cfd`
+**别名**: `cfd`
 
-Toggles claim flag debug mode
-
-___
-#### `/claimflag [<flag> <source> <target> <value> [context] | <target> <value> [context]]`
-**Aliases**: `cf`
-
-Gets/Sets claim flags in the claim you are standing in.
+开关领地权限调试模式
 
 ___
-#### `/claimflaggroup <group> <flag> <source> <target> <value> | <target> <value>`
-**Aliases**: `cfg`
+#### `/claimflag [<权限> <来源> <目标> <值> [context] | <目标> <值> [context]]`
+**别名**: `cf`
 
-Gets/Sets flag permission for a group in claim you are standing in.
+获取/设定你所处的领地的权限
 
 ___
-#### `/claimflagplayer <player> <flag> <source> <target> <value> | <target> <value>`
-**Aliases**: `cfp`
+#### `/claimflaggroup <组> <权限> <来源> <目标> <值> | <目标> <值>`
+**别名**: `cfg`
 
-Adds flag permission to player.
+获取/设定一个组在你所处的领地的权限
+
+___
+#### `/claimflagplayer <玩家> <权限> <来源> <目标> <值> | <目标> <值>`
+**别名**: `cfp`
+
+为玩家增加权限
 
 ___
 #### `/claimflagreset`
-**Aliases**: `cfr`
+**别名**: `cfr`
 
-Resets a claim to flag defaults.
+将一个领地的权限重置为默认状态
 
 
-### Options
+### 选项
 ___
-#### `/claimoption [<option> <value>]`
-**Aliases**: `co`
+#### `/claimoption [<选项> <值>]`
+**别名**: `co`
 
-Gets/Sets options in the claim you are standing in.
-
-___
-#### `/claimoptiongroup <group> [<option> <value>]`
-**Aliases**: `cog`
-
-Gets/Sets options for a group in claim you are standing in.
+获取/设定你所处的领地的选项
 
 ___
-#### `/claimoptionplayer <player> [<option> <value>]`
-**Aliases**: `cop`
+#### `/claimoptiongroup <组> [<选项> <值>]`
+**别名**: `cog`
 
-Gets/Sets options for a player in claim you are standing in.
-
-
-### Trust
+获取/设定一个组在你所处的领地的选项
 
 ___
-#### `/accesstrust <player> <group>`
-**Aliases**: `at`
+#### `/claimoptionplayer <玩家> [<选项> <值>]`
+**别名**: `cop`
 
-Grants a player entry to your claim(s) and use of your bed
+获取/设定一个玩家在你所处的领地的选项
 
-___
-#### `/permissiontrust <player>|<group>`
-**Aliases**: `pt`
 
-Grants a player permission to grant their level of permission to others
+### 信任
 
 ___
-#### `/containertrust <player>|<group>`
-**Aliases**: `ct`
+#### `/accesstrust <玩家>|<组>`
+**别名**: `at`
 
-Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers
-
-___
-#### `/trust <player>|<group>`
-**Aliases**: `t`
-
-Grants a player edit access to your claim(s)
+允许一个玩家进入你的领地并使用床
 
 ___
-#### `/trustall <player>|<group>`
-**Aliases**: `ta`
+#### `/permissiontrust <玩家>|<组>`
+**别名**: `pt`
 
-Grants player's access to all your claims
-
-___
-#### `/untrust <player>|<group>`
-**Aliases**: `ut`
-
-Revokes a player's access to your claim
+允许一个玩家将他所拥有的权限授予他人
 
 ___
-#### `/untrustall <player>|<group>`
-**Aliases**: `uta`
+#### `/containertrust <玩家>|<组>`
+**别名**: `ct`
 
-Revokes a player's access to all your claims
+允许一个玩家使用你领地的容器、作物、动物、床、按钮和拉杆
+
+___
+#### `/trust <玩家>|<组>`
+**别名**: `t`
+
+允许一个玩家编辑你的领地
+
+___
+#### `/trustall <玩家>|<组>`
+**别名**: `ta`
+
+给予玩家你全部领地的权限
+
+___
+#### `/untrust <玩家>|<组>`
+**别名**: `ut`
+
+撤销一个玩家在你领地的权限
+
+___
+#### `/untrustall <玩家>|<组>`
+**别名**: `uta`
+
+撤销一个玩家在你全部领地的权限
 
 ___
 #### `/trustlist`
-Lists permissions for the claim you're standing in
+列出你所处的领地的权限
 
 
-### Admin
-
-___
-#### `/adjustbonusclaimblocks <player> <amount> [world]`
-**Aliases**: `acb`
-
-Adds or subtracts bonus claim blocks for a player
+### 管理
 
 ___
-#### `/setaccruedclaimblocks <player> <amount> [<world>]`
-**Aliases**: `scb`
+#### `/adjustbonusclaimblocks <玩家> <数量> [世界]`
+**别名**: `acb`
 
-Updates a player's accrued claim block total.
+增加或减少一个玩家的额外领地方块
+
+___
+#### `/setaccruedclaimblocks <玩家> <数量> [<世界>]`
+**别名**: `scb`
+
+更新一个玩家已用领地方块的总数
 
 ___
 #### `/adminclaims`
-**Aliases**: `ac`
+**别名**: `ac`
 
-Switches the shovel tool to administrative claims mode
+将锹工具切换为系统领地模式
 
 ___
-#### `/adminclaimlist [world]`
-**Aliases**: `adminclaimslist`, `claimadminlist`
+#### `/adminclaimlist [世界]`
+**别名**: `adminclaimslist`, `claimadminlist`
 
-List all administrative claims
+列出所有系统领地
 
 ___
 #### `/deleteclaim`
-**Aliases**: `dc`
+**别名**: `dc`
 
-Deletes the claim you're standing in, even if it's not your claim
+删除你所处的领地，即便该领地不属于你
 
 ___
-#### `/deleteallclaims [player]`
-**Aliases**: `dac`
+#### `/deleteallclaims [玩家]`
+**别名**: `dac`
 
-Delete all of another player's claims
+删除一个玩家全部的领地
 
 ___
 #### `/deletealladminclaims`
-Deletes all administrative claims
+删除所有系统领地
 
 ___
 #### `/ignoreclaims`
-**Aliases**: `ic`
+**别名**: `ic`
 
-Toggles ignore claims mode
-
-___
-#### `/claimclear <target> [<claim> [<world>]]`
-Allows clearing of entities within one or more claims.
+开关忽略领地模式
 
 ___
-#### `/claimpermissiongroup <group> [<permission> <value>]`
-**Aliases**: `cpg`
-
-Sets a permission on a group with a claim context
+#### `/claimclear <目标> [<领地> [<世界>]]`
+允许一个或多个领地内的实体清理
 
 ___
-#### `/claimpermissionplayer <player> [<permission> <value>]`
-**Aliases**: `cpp`
+#### `/claimpermissiongroup <组> [<权限节点> <值>]`
+**别名**: `cpg`
 
-Sets a permission on a player with a claim context
+设定一个组在领地环境的权限
+
+___
+#### `/claimpermissionplayer <玩家> [<权限节点> <值>]`
+**别名**: `cpp`
+
+设定一个玩家在领地环境的权限
 
 ___
 #### `/restorenature`
-**Aliases**: `rn`
+**别名**: `rn`
 
-Switches the shovel tool to restoration mode
+将锹工具切换为恢复模式
 
 ___
 #### `/restorenatureaggressive`
-**Aliases**: `rna`
+**别名**: `rna`
 
-Switches the shovel tool to aggressive restoration mode
+将锹工具切换为强力恢复模式
 
 ___
-#### `/restorenaturefill [radius]`
-**Aliases**: `rnf`
+#### `/restorenaturefill [半径]`
+**别名**: `rnf`
 
-Switches the shovel tool to fill mode
+将锹工具切换为填充模式
 
 ___
 #### `/unlockdrops`
-Allows other players to pick up the items you dropped when you died
+允许其他玩家拾取你死亡掉落的物品
 
 ___
-#### `/gpdebug <on>|<off>|<record>|<paste> [<player>]`
-Toggles debug
+#### `/gpdebug <on>|<off>|<record>|<paste> [<玩家>]`
+开关调试
 
 ___
 #### `/gpreload`
-Reloads Grief Prevention's configuration settings
+重载插件的配置设定
 
 
-### Chat
+### 聊天
 
 ___
 #### `/ignoredplayerlist`
-**Aliases**: `ignoredlist`
+**别名**: `ignoredlist`
 
-Lists the players you're ignoring in chat
-
-___
-#### `/ignoreplayer [player]`
-**Aliases**: `ignore`
-
-Ignores another player's chat messages
+列出你聊天中屏蔽的玩家
 
 ___
-#### `/unignoreplayer [player]`
-**Aliases**: `unignore`
+#### `/ignoreplayer [玩家]`
+**别名**: `ignore`
 
-Unignores another player's chat messages
-
-___
-#### `/separate <player1> <player2>`
-Forces two players to ignore each other in chat
+屏蔽另一个玩家的聊天信息
 
 ___
-#### `/unseparate <player1> <player2>`
-Reverses /separate
+#### `/unignoreplayer [玩家]`
+**别名**: `unignore`
+
+取消屏蔽另一个玩家的聊天信息
 
 ___
-#### `/softmute <player>`
-Toggles whether a player's messages will only reach other soft-muted players
+#### `/separate <玩家1> <玩家2>`
+强制使两个玩家在聊天中互相屏蔽
+
+___
+#### `/unseparate <玩家1> <玩家2>`
+撤销 /separate
+
+___
+#### `/softmute <玩家>`
+设置一个玩家的信息是否只能发送给其他轻度禁言的玩家
 
 
-### Misc
+### 杂项
 
 ___
 #### `/gphelp`
-Lists detailed information on each command.
+列出每条指令的详细信息
 
