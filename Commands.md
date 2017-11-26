@@ -4,87 +4,87 @@
 
 ### 领地
 
-* [/abandonclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonclaim)
-* [/abandonallclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonallclaims)
-* [/abandontopclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandontopclaim)
-* [/basicclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#basicclaims)
-* [/claim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claim)
-* [/claimbook [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
-* [/claimfarewell \<"信息"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
-* [/claimgreeting \<"信息"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
-* [/claimbuy](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbuy)
-* [/claimsell \<价格\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsell-price)
-* [/buyclaimblocks [方块数]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
-* [/sellclaimblocks [方块数]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
-* [/cuboid](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#cuboid)
-* [/inherit](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#inherit)
-* [/claimlist [\<玩家\> [世界]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimlist-player-world)
-* [/claiminfo [id]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claiminfo-id)
-* [/claimsetspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsetspawn)
-* [/claimspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimspawn)
-* [/claimsubdivide](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsubdivide)
-* [/claimtransfer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimtransfer-player)
-* [/givepet cancel|\<玩家\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#givepet-cancelplayer)
-* [/claimname ["名称"]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimname-name)
-* [/playerinfo \<玩家\> \<世界\>|\<玩家\>|[\<世界\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#playerinfo-player-worldplayerworld)
+* [/abandonclaim](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#abandonclaim)
+* [/abandonallclaims](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#abandonallclaims)
+* [/abandontopclaim](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#abandontopclaim)
+* [/basicclaims](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#basicclaims)
+* [/claim](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claim)
+* [/claimbook [玩家]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimbook-%E7%8E%A9%E5%AE%B6)
+* [/claimfarewell \<"信息"\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimfarewell-%E4%BF%A1%E6%81%AF)
+* [/claimgreeting \<"信息"\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimgreeting-%E4%BF%A1%E6%81%AF)
+* [/claimbuy](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimbuy)
+* [/claimsell \<价格\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimsell-%E4%BB%B7%E6%A0%BC)
+* [/buyclaimblocks [方块数]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#buyclaimblocks-%E6%96%B9%E5%9D%97%E6%95%B0)
+* [/sellclaimblocks [方块数]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#sellclaimblocks-%E6%96%B9%E5%9D%97%E6%95%B0)
+* [/cuboid](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#cuboid)
+* [/inherit](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#inherit)
+* [/claimlist [\<玩家\> [世界]]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimlist-%E7%8E%A9%E5%AE%B6-%E4%B8%96%E7%95%8C)
+* [/claiminfo [id]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claiminfo-id)
+* [/claimsetspawn](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimsetspawn)
+* [/claimspawn](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimspawn)
+* [/claimsubdivide](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimsubdivide)
+* [/claimtransfer [玩家]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimtransfer-%E7%8E%A9%E5%AE%B6)
+* [/givepet cancel|\<玩家\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#givepet-cancel%E7%8E%A9%E5%AE%B6)
+* [/claimname ["名称"]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimname-%E5%90%8D%E7%A7%B0)
+* [/playerinfo \<玩家\> \<世界\>|\<玩家\>|[\<世界\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#playerinfo-%E7%8E%A9%E5%AE%B6-%E4%B8%96%E7%95%8C%E7%8E%A9%E5%AE%B6%E4%B8%96%E7%95%8C)
 
 ### 权限
 
-* [/claimflagdebug](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagdebug)
-* [/claimflag [\<权限\> \<来源\> \<目标\> \<值\> [context] | \<目标\> \<值\> [context]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflag-flag-source-target-value-context--target-value-context)
-* [/claimflaggroup \<组\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflaggroup-group-flag-source-target-value--target-value)
-* [/claimflagplayer \<玩家\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagplayer-player-flag-source-target-value--target-value)
-* [/claimflagreset](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagreset)
+* [/claimflagdebug](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimflagdebug)
+* [/claimflag [\<权限\> \<来源\> \<目标\> \<值\> [context] | \<目标\> \<值\> [context]]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimflag-%E6%9D%83%E9%99%90-%E6%9D%A5%E6%BA%90-%E7%9B%AE%E6%A0%87-%E5%80%BC-context--%E7%9B%AE%E6%A0%87-%E5%80%BC-context)
+* [/claimflaggroup \<组\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimflaggroup-%E7%BB%84-%E6%9D%83%E9%99%90-%E6%9D%A5%E6%BA%90-%E7%9B%AE%E6%A0%87-%E5%80%BC--%E7%9B%AE%E6%A0%87-%E5%80%BC)
+* [/claimflagplayer \<玩家\> \<权限\> \<来源\> \<目标\> \<值\> | \<目标\> \<值\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimflagplayer-%E7%8E%A9%E5%AE%B6-%E6%9D%83%E9%99%90-%E6%9D%A5%E6%BA%90-%E7%9B%AE%E6%A0%87-%E5%80%BC--%E7%9B%AE%E6%A0%87-%E5%80%BC)
+* [/claimflagreset](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimflagreset)
 
 ### 选项
-* [/claimoption [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoption-option-value)
-* [/claimoptiongroup \<组\> [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptiongroup-group-option-value)
-* [/claimoptionplayer \<玩家\> [\<选项\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptionplayer-player-option-value)
+* [/claimoption [\<选项\> \<值\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimoption-%E9%80%89%E9%A1%B9-%E5%80%BC)
+* [/claimoptiongroup \<组\> [\<选项\> \<值\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimoptiongroup-%E7%BB%84-%E9%80%89%E9%A1%B9-%E5%80%BC)
+* [/claimoptionplayer \<玩家\> [\<选项\> \<值\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimoptionplayer-%E7%8E%A9%E5%AE%B6-%E9%80%89%E9%A1%B9-%E5%80%BC)
 
 ### 信任
 
-* [/accesstrust \<玩家\> \<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
-* [/permissiontrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
-* [/containertrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
-* [/trust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
-* [/trustall \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
-* [/untrust \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
-* [/untrustall \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
-* [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustlist)
+* [/accesstrust \<玩家\> \<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#accesstrust-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/permissiontrust \<玩家\>|\<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#permissiontrust-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/containertrust \<玩家\>|\<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#containertrust-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/trust \<玩家\>|\<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#trust-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/trustall \<玩家\>|\<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#trustall-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/untrust \<玩家\>|\<组\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#untrust-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/untrustall \<玩家\>|\<组\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergrouphttps://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#untrustall-%E7%8E%A9%E5%AE%B6%E7%BB%84)
+* [/trustlist](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#trustlist)
 
 ### 管理
 
-* [/adjustbonusclaimblocks \<玩家\> \<数量\> [世界]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-player-amount-world)
-* [/setaccruedclaimblocks \<玩家\> \<数量\> [\<世界\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#setaccruedclaimblocks-player-amount-world)
-* [/adminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaims)
-* [/adminclaimlist [世界]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaimlist-world)
-* [/deleteclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteclaim)
-* [/deleteallclaims [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteallclaims-player)
-* [/deletealladminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deletealladminclaims)
-* [/ignoreclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoreclaims)
-* [/claimclear \<目标\> [\<领地\> [\<世界\>]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimclear-target-claim-world)
-* [/claimpermissiongroup \<组\> [\<权限节点\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissiongroup-group-permission-value)
-* [/claimpermissionplayer \<玩家\> [\<权限节点\> \<值\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimpermissionplayer-player-permission-value)
-* [/restorenature](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenature)
-* [/restorenatureaggressive](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenatureaggressive)
-* [/restorenaturefill [半径]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenaturefill-radius)
-* [/unlockdrops](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unlockdrops)
-* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<玩家\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-onoffrecordpaste-player)
-* [/gpreload](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpreload)
+* [/adjustbonusclaimblocks \<玩家\> \<数量\> [世界]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-%E7%8E%A9%E5%AE%B6-%E6%95%B0%E9%87%8F-%E4%B8%96%E7%95%8C)
+* [/setaccruedclaimblocks \<玩家\> \<数量\> [\<世界\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#setaccruedclaimblocks-%E7%8E%A9%E5%AE%B6-%E6%95%B0%E9%87%8F-%E4%B8%96%E7%95%8C)
+* [/adminclaims](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#adminclaims)
+* [/adminclaimlist [世界]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#adminclaimlist-%E4%B8%96%E7%95%8C)
+* [/deleteclaim](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#deleteclaim)
+* [/deleteallclaims [player]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#deleteallclaims-%E7%8E%A9%E5%AE%B6)
+* [/deletealladminclaims](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#deletealladminclaims)
+* [/ignoreclaims](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#ignoreclaims)
+* [/claimclear \<目标\> [\<领地\> [\<世界\>]]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimclear-%E7%9B%AE%E6%A0%87-%E9%A2%86%E5%9C%B0-%E4%B8%96%E7%95%8C)
+* [/claimpermissiongroup \<组\> [\<权限节点\> \<值\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimpermissiongroup-%E7%BB%84-%E6%9D%83%E9%99%90%E8%8A%82%E7%82%B9-%E5%80%BC)
+* [/claimpermissionplayer \<玩家\> [\<权限节点\> \<值\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#claimpermissionplayer-%E7%8E%A9%E5%AE%B6-%E6%9D%83%E9%99%90%E8%8A%82%E7%82%B9-%E5%80%BC)
+* [/restorenature](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#restorenature)
+* [/restorenatureaggressive](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#restorenatureaggressive)
+* [/restorenaturefill [半径]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#restorenaturefill-%E5%8D%8A%E5%BE%84)
+* [/unlockdrops](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#unlockdrops)
+* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<玩家\>]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#gpdebug-onoffrecordpaste-%E7%8E%A9%E5%AE%B6)
+* [/gpreload](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#gpreload)
 
 ### 聊天
 
-* [/ignoredplayerlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoredplayerlist)
-* [/ignoreplayer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#ignoreplayer-player)
-* [/unignoreplayer [玩家]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unignoreplayer-player)
-* [/separate \<玩家1\> \<玩家2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#separate-player1-player2)
-* [/unseparate \<玩家1\> \<玩家2\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unseparate-player1-player2)
-* [/softmute \<玩家\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#softmute-player)
+* [/ignoredplayerlist](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#ignoredplayerlist)
+* [/ignoreplayer [玩家]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#ignoreplayer-%E7%8E%A9%E5%AE%B6)
+* [/unignoreplayer [玩家]](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#unignoreplayer-%E7%8E%A9%E5%AE%B6)
+* [/separate \<玩家1\> \<玩家2\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#separate-%E7%8E%A9%E5%AE%B61-%E7%8E%A9%E5%AE%B62)
+* [/unseparate \<玩家1\> \<玩家2\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#unseparate-%E7%8E%A9%E5%AE%B61-%E7%8E%A9%E5%AE%B62)
+* [/softmute \<玩家\>](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#softmute-%E7%8E%A9%E5%AE%B6)
 
 
 ### 杂项
 
-* [/gphelp](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gphelp)
+* [/gphelp](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands#gphelp)
 
 
 # 指令详情
@@ -110,7 +110,7 @@ ___
 
 ___
 #### `/claim`
-认领一个WE插件选区  
+认领一个WE插件选区
 注意：此指令仅在服务器安装WorldEdit时生效
 
 ___
