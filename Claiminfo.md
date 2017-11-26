@@ -14,6 +14,6 @@
 ### PvP覆盖
 覆盖Sponge配置中的维度PvP设定，它拥有三种状态：
 
-`TRUE` - 启用领地中的PvP
-`FALSE` - 禁用领地中的PvP
-`UNDEFINED` - 使用Sponge配置中定义的设定
+`TRUE` - 启用领地中的PvP  
+`FALSE` - 禁用领地中的PvP  
+`UNDEFINED` - 使用Sponge配置中定义的设定  
