@@ -1,21 +1,21 @@
-:warning: In this page, we will explain how to start using GriefPrevention in your Sponge server step by step. Be sure that you are running GriefPrevention in a **Sponge** Server, not a **Bukkit** Server. :warning: 
+:warning: 在此页面，我们将逐步介绍如何在你的Sponge服务器上使用GriefPrevention，请确保你运行GriefPrevention的是一个**Sponge**服务器，而不是一个**Bukkit**服务器。:warning: 
 
-## Getting Started
+## 准备开始
 
-### Requirements
+### 需求
 
-* A permissions plugin (We recommend [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274), but others like PermissionsEx might also work)
-* An up-to-date sponge [version](https://www.spongepowered.org/downloads)
+* 一个权限管理插件（我们推荐[LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274)，但其他的如PermissionsEx或许也有效）
+* 一个[最新版](https://www.spongepowered.org/downloads)的Sponge
 
-### Installation
+### 安装
 
-Grab the latest GriefPrevention jar from our [official download page](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your severs mods folder.
+在我们的[官方下载页面](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/)获取最新版的GriefPrevention文件，确保你选择了正确的Minecraft版本，并且保持更新！下载完成后将其放入你服务器的mods文件夹。
 
-Now start your server once to generate all configuration files, to check if GriefPrevention was loaded sucessfully you can type `/sponge plugins`. Next shut down your server and start configuring your server.
+现在先将你的服务器启动一次，以生成全部的配置文件，你可以输入`/sponge plugins`来检查GriefPrevention是否成功被加载。在这之后，你就可以关闭服务器并开始配置工作了
 
-### Configuration
+### 配置
 
-All configuration files can be found in a folder called `griefprevention` in your servers config directory.
+所有配置文件都能在服务器配置路径中的`griefprevention`文件夹找到。
 
 ```
 config/
@@ -37,30 +37,30 @@ config/
     └── softMute.txt
 ```
 
-You can change a number of settings in the config file. The file has detailed annotations that should make it clear what each option does. There are three types of configs:
+你可以在配置文件中改变诸多设定，对于每条选项的作用，文件都中有详细的注释以保证清晰明了，共有三种类型的配置:
 
-* Global
-* Dimension
-* World
+* 全局
+* 维度
+* 世界
 
-Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs. To enable the dimension or world configs you have to set `config-enabled=true` inside the config you want to be active.
+全局配置文件会影响一个服务器全部的世界和维度，默认的配置均为此级别。维度配置文件用于影响指定的维度或世界组，这类的配置会覆盖全局配置文件。世界配置文件仅用于修改单独的世界，世界配置会覆盖维度和全局配置。若要启用维度或世界配置，你需要在待激活的配置中设定`config-enabled=true`。
 
-Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside `config/griefprevention/worlds/minecraft/overworld/world/ClaimData`.
+领地数据存放于领地所在维度对应的文件夹中，举例来说，所有的主世界领地储存在`config/griefprevention/worlds/minecraft/overworld/world/ClaimData`中。
 
-By default player data for all worlds combined is found inside the ´GlobalPlayerData´ folder at the root of the GriefGrevention configuration folder. If you set `use-global-storage=false` inside your `global.conf` each dimension will save its player data separately, this will for example change that accrued blocks are per dimension and related to the time spend in that specific dimension.
+默认情况下，所有世界的玩家数据存放于GriefGrevention配置文件夹根目录下的´GlobalPlayerData´中，如果你在`global.conf`中设定了`use-global-storage=false`，那么每个维度会单独储存玩家数据，这会使已用方块数变为每个维度单独统计，并且会与玩家在特定维度内花费的时间相关联。
 
-There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options).
+除此以外，你还需要用你的权限系统设定一些选项，详情可查阅[选项页面](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)。
  
-### Permissions
+### 权限节点
 
-After install GriefPrevention correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `griefprevention.user`. For basic admin setup, use the permission `griefprevention.admin`. 
+在正确安装了GriefPrevention后，你需要给你的玩家认领土地的权限，这些权限默认是不提供的。基础的设置仅需要`griefprevention.user`，对于管理组设置，可使用权限节点`griefprevention.admin`。
 
-If you want more fine tuned permissions you can find all permissions [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java) and for a list of all command permissions & their usage check [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions). 
+如果你需要更细致的权限调整，你可以[在此](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java)找到所有的权限节点，若想查看全部指令的权限节点及其用途，亦可[在此](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)查阅。
 
-To apply the above permissions in LuckPerms, run the following command
+若要将上述权限节点应用于LuckPerms，可运行以下指令
 
 ```
 /lp group <defaultgroup> permission set griefprevention.user
 ```
 
-For ´defaultgroup´ use your default group, use "default" if you don't have one.
+其中´defaultgroup´需使用玩家默认的组名，如果不存在，请使用"default"。
