@@ -1,11 +1,11 @@
-GriefPrevention是一个提供了自助式区域保护功能的插件，它让你能通过额外的选项微调用户或用户组对门、箱子、建造等方面的权限。下方给出了一些基础的领地管理说明，若需要进一步的调整请查阅[权限页面](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)。
+GriefPrevention是一个提供了自助式区域保护功能的插件，它让你能通过额外的选项微调用户或用户组对门、箱子、建造等方面的权限。下方给出了一些基础的领地管理说明，若需要进一步的调整请查阅[权限页面](https://github.com/Mrkwtkr/GriefPrevention/wiki/Flags)。
 
 所有示例编写时均为默认情况。
 
 ## 创建领地
 
 一共有两种类型的领地，系统领地与基础领地，两者均拥有二维和三维模式。领地类型切换可使用`/adminclaims`与`/basicclaims`。相比普通玩家能创建的基础领地，系统领地没有尺寸限制，且拥有不同的权限。两种模式则源于领地成形定义的差异。模式切换可使用`/cuboidclaims`：二维领地从你标记的最低点以下5格开始，直到Y高度的最大值。在三维模式中Y高度取决于你实际的点击位置，允许更为精确的领地尺寸控制。
-玩家若要认领区块，他们需要对应的权限节点和足够的领地方块数，你可以在[选项](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)中进行配置。
+玩家若要认领区块，他们需要对应的权限节点和足够的领地方块数，你可以在[选项](https://github.com/Mrkwtkr/GriefPrevention/wiki/Options)中进行配置。
 
 ### 金锹
 你需要使用金锹来创建领地（物品可在配置文件中修改），或改变领地的尺寸和位置。别忘了还有改变领地类型和模式的指令！
