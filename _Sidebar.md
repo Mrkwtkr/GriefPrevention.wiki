@@ -9,8 +9,8 @@
 **高级**
 * [指令](https://github.com/Mrkwtkr/GriefPrevention/wiki/Commands)
 * [调试](https://github.com/Mrkwtkr/GriefPrevention/wiki/Debugging)
-* [权限节点](https://github.com/Mrkwtkr/GriefPrevention/wiki/Permissions)
-* [领地权限](https://github.com/Mrkwtkr/GriefPrevention/wiki/Flags)
+* [权限节点(待翻译)](https://github.com/Mrkwtkr/GriefPrevention/wiki/Permissions)
+* [领地权限(待翻译)](https://github.com/Mrkwtkr/GriefPrevention/wiki/Flags)
 * [选项](https://github.com/Mrkwtkr/GriefPrevention/wiki/Options)
 * [领地信息](https://github.com/Mrkwtkr/GriefPrevention/wiki/Claiminfo)
 * [信任系统](https://github.com/Mrkwtkr/GriefPrevention/wiki/Trust-System)
